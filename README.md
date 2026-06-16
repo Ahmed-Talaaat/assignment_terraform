@@ -22,3 +22,4 @@ terraform apply
 - Dynamic EC2 metadata display
 - ALB load balancing
 - Auto Scaling across two Availability Zones
+# Terraform ALB ASG Assignment
